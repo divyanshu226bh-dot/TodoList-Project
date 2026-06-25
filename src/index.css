@@ -1,0 +1,12 @@
+@import "tailwindcss";
+*{
+	font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.t{
+	@apply transition-all duration-200 ease-in-out
+}
+
+.btn{
+	@apply bg-blue-600 hover:bg-blue-700 text-white p-3 py-1 text-sm font-bold rounded-lg mx-1 cursor-pointer disabled:bg-blue-300
+}
